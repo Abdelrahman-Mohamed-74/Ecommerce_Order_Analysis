@@ -1,56 +1,61 @@
-# 📊 Project Title
+ 🛒 E-commerce Orders Analysis
 
-## 🎯 Project Overview
-A short description of the project goal (e.g., analyzing sales data to extract KPIs such as revenue, customer count, and average order value).
-
----
-
-## 🛠️ Tools & Technologies
-- Excel (data cleaning)
-- Power Query (data transformation)
-- Power BI Desktop (dashboard & reporting)
+ 📌 Project Overview
+- This project focuses on analyzing "E-commerce orders" data to extract valuable business insights.  
+- Using (Power Query) for data cleaning & transformation and (Power BI) for building interactive dashboards.
+- The analysis highlights customer behavior, sales performance, and order trends across different years.
 
 ---
 
-## 📂 Dataset
-- **Source:** (e.g., Kaggle / dummy dataset / internal data)
-- **Size:** (number of rows + columns)
-- **Key Columns:**
-  - Column1 → description
-  - Column2 → description
+ 🛠️ Tools & Technologies
+- Power Query: Data cleaning, transformation, and preparation.  
+- Power BI: Data visualization and dashboard creation.  
 
 ---
 
-## 🔄 Workflow
-1. Data cleaning (remove duplicates, handle missing values).
-2. Add calculated columns or DAX measures.
-3. Build dashboard with:
-   - Key performance indicators (KPIs)
-   - Time-based trends
-   - Regional/Product comparisons
+ 📊 Key Insights from Dashboard
+
+ 🔹 General KPIs
+- Total Sales: 34.4M 💵  
+- Total Revenue: 30.4M 💰  
+- Total Customers: 89.3K 👨‍🦰  
+- Total Products: 27.5K 📦 
+- Total States Covered: 27 🗺️  
 
 ---
 
-## 📸 Screenshots
-![Dashboard Screenshot](screenshots/dashboard.png)
-
-*(Add one or more screenshots of your dashboard. You can place them inside a `screenshots/` folder.)*
-
----
-
-## 📁 Project Files
-- `data/...xlsx` → dataset (or sample data if full data is not shareable)
-- `reports/...pbix` → Power BI Desktop file
-- `reports/...pdf` → exported PDF version of the report
+ 🔹 Customers & Sales Insights
+- Top Cities by Customers & Sales 🗺️
+- Sales by Quarter & Month 💵  
 
 ---
 
-## 🚀 Key Insights
-- Insight 1 (e.g., revenue increased by 30% in Q4)
-- Insight 2
-- Insight 3
+ 🔹 Product & Category Insights
+- Top Product Category by sales & quantity 📦 
 
 ---
 
-## 📌 Additional Notes
-(Any limitations, challenges, or future improvement ideas.)
+ 🔹 Orders & Payments Insights
+- Order Status 📊
+- Approval Speed ✅
+- Top Payment Methods 💳 
+
+---
+
+ 📈 Reports
+Report 1
+![Dashboard 1](Report%201.png)  
+
+Report 2
+![Dashboard 2](Report%202.png)  
+
+---
+
+## 🚀 Conclusion
+The analysis provides actionable insights for business growth:
+- São Paulo & Rio de Janeiro are the "biggest markets"🔝  
+- "Toys" dominate sales and product quantity 🧸  
+- Credit Card is the most used payment method 💳 
+- Seasonal patterns indicate "Q2 as the strongest quarter" for sales 📊 
+
+---
