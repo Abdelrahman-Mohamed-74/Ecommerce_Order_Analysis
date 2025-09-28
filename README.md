@@ -58,7 +58,7 @@ Report 2
 The analysis provides actionable insights for business growth:
 - São Paulo & Rio de Janeiro are the "biggest markets"🔝  
 - "Toys" dominate sales and product quantity 🧸  
-- Credit Card is the most used payment method 💳 
+- "Credit Card" is the most used payment method 💳 
 - Seasonal patterns indicate "Q2 as the strongest quarter" for sales 📈 
 
 ---
